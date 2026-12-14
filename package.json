@@ -1,0 +1,11 @@
+{
+  "name": "hola-mundo",
+  "version": "1.0.0",
+  "description": "Aplicación web Hola mundo en Node.js para Docker Hub",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Arisleidy Melo",
+  "license": "MIT"
+}
