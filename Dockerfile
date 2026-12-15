@@ -4,6 +4,10 @@ FROM node:22-alpine
 # Carpeta de trabajo dentro del contenedor
 WORKDIR /app
 
+# Versión de la imagen (el pipeline le pasa el commit)
+ARG VERSION=local
+ENV VERSION=$VERSION
+
 # Copiar los archivos de la aplicación
 COPY package.json app.js ./
 

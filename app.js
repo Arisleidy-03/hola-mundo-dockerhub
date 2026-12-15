@@ -42,6 +42,7 @@ const pagina = `<!DOCTYPE html>
     <p>Aplicación web en Node.js ejecutándose dentro de un contenedor de Docker.</p>
     <footer>
         Contenedor: ${os.hostname()} &middot; Node ${process.version}<br>
+        Versión: ${(process.env.VERSION || 'local').slice(0, 7)}<br>
         Arisleidy Melo &middot; 2025-1044
     </footer>
 </body>
