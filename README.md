@@ -136,6 +136,16 @@ En el plan Free el servicio se apaga si no recibe visitas, por eso la primera ca
 
 **Producción:** https://hola-mundo-arisleidy.onrender.com
 
+### Resultado del pipeline
+
+Ejecución exitosa en GitHub Actions: los dos jobs terminan en verde para el commit `ce11065`.
+
+![Ejecución exitosa del workflow en GitHub Actions](capturas/github-actions-exitoso.png)
+
+Aplicación desplegada en Render mostrando la versión `ce11065`, el mismo commit de la ejecución anterior:
+
+![Aplicación Hola mundo desplegada en Render](capturas/app-en-render.png)
+
 ## Resultado
 
 Aplicación funcionando dentro del contenedor:
